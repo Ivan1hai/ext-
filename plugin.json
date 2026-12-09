@@ -12,7 +12,7 @@
             "source": "https://www.alicesw.com",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/chinese_novel/alice_ok/icon.png",
             "description": "爱丽丝书屋 - Truyện tiếng Trung (Next.js site, doc qua API JSON cong khai).",
-            "type": "chinese_novel",
+            "type": "novel",
             "locale": "zh-CN"
         },
         {
@@ -67,7 +67,7 @@
             "source": "https://m.xncwxw.net",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/chinese_novel/xncwxw_ok/icon.png",
             "description": "新暖才文学网 / 翠微居 - m.xncwxw.net (truyen tien Trung, GBK)",
-            "type": "chinese_novel",
+            "type": "novel",
             "locale": "zh-CN"
         },
         {
