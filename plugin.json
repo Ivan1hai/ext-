@@ -1,0 +1,85 @@
+{
+  "metadata": {
+    "author": "ivanzzz++",
+    "description": "Danh sách plugin vBook 18+ / NSFW"
+  },
+  "data": [
+    {
+      "name": "AliceSW - 爱丽丝书屋",
+      "author": "ivanzzz++",
+      "path": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/chinese_novel/alice_ok/plugin.zip",
+      "version": 7,
+      "source": "https://www.alicesw.com",
+      "icon": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/chinese_novel/alice_ok/icon.png",
+      "description": "爱丽丝书屋 - Truyện tiếng Trung (Next.js site, doc qua API JSON cong khai).",
+      "type": "chinese_novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "banshanren - 搬山人小说网",
+      "author": "ivanzzz++",
+      "path": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/chinese_novel/banshanren.com_ok/plugin.zip",
+      "version": 1,
+      "source": "https://www.banshanren.com/",
+      "icon": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/chinese_novel/banshanren.com_ok/icon.png",
+      "description": "搬山人小说网 - Truyen tien Trung. Doc offline, muc luc day du.",
+      "type": "novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "筆下中文網 (bixiazw)",
+      "author": "ivanzzz++",
+      "path": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/chinese_novel/bixiazw.net_ok/plugin.zip",
+      "version": 1,
+      "source": "https://www.bixiazw.net",
+      "icon": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/chinese_novel/bixiazw.net_ok/icon.png",
+      "description": "筆下中文網 - Truyện tiếng Trung (PHP SSR, mục lục đầy đủ trong 1 trang).",
+      "type": "novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "禁忌书屋 (cool18)",
+      "author": "ivanzzz++",
+      "path": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/chinese_novel/cool18.com_ok/plugin.zip",
+      "version": 1,
+      "source": "https://www.cool18.com/bbs4/",
+      "icon": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/chinese_novel/cool18.com_ok/icon.png",
+      "description": "禁忌书屋 cool18.com - Truyen tien Trung (van xuoi, nhieu tap).",
+      "type": "novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "第一版主网 (111bz)",
+      "author": "ivanzzz++",
+      "path": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/chinese_novel/m.111bz.cc_ok/plugin.zip",
+      "version": 1,
+      "source": "http://m.111bz.cc",
+      "icon": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/chinese_novel/m.111bz.cc_ok/icon.png",
+      "description": "第一版主网 - m.111bz.cc (truyen tien Trung, GBK)",
+      "type": "novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "新暖才文学网 (翠微居)",
+      "author": "ivanzzz++",
+      "path": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/chinese_novel/xncwxw_ok/plugin.zip",
+      "version": 2,
+      "source": "https://m.xncwxw.net",
+      "icon": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/chinese_novel/xncwxw_ok/icon.png",
+      "description": "新暖才文学网 / 翠微居 - m.xncwxw.net (truyen tien Trung, GBK)",
+      "type": "chinese_novel",
+      "locale": "zh-CN"
+    },
+    {
+      "name": "Truyen H",
+      "author": "ivanzzz++",
+      "path": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/novel/truyenh.top_ok/plugin.zip",
+      "version": 2,
+      "source": "https://truyenh.top/",
+      "icon": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/novel/truyenh.top_ok/icon.png",
+      "description": "Đọc truyện H trên truyenh.top (WordPress, lich-slg-style)",
+      "type": "novel",
+      "locale": "vi_VN"
+    }
+  ]
+}
