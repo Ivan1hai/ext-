@@ -27,10 +27,10 @@
             "locale": "zh-CN"
         },
         {
-            "name": "筆下中文網 (bixiazw)",
+            "name": "Bixiazw - 筆下中文網",
             "author": "ivanzzz++",
             "path": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/chinese_novel/bixiazw.net_ok/plugin.zip",
-            "version": 2,
+            "version": 3,
             "source": "https://www.bixiazw.net",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/chinese_novel/bixiazw.net_ok/icon.png",
             "description": "筆下中文網 - Truyện tiếng Trung (PHP SSR, mục lục đầy đủ trong 1 trang).",
@@ -38,10 +38,10 @@
             "locale": "zh-CN"
         },
         {
-            "name": "禁忌书屋 (cool18)",
+            "name": "cool18 - 禁忌书屋",
             "author": "ivanzzz++",
             "path": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/chinese_novel/cool18.com_ok/plugin.zip",
-            "version": 1,
+            "version": 2,
             "source": "https://www.cool18.com/bbs4/",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/chinese_novel/cool18.com_ok/icon.png",
             "description": "禁忌书屋 cool18.com - Truyen tien Trung (van xuoi, nhieu tap).",
@@ -49,21 +49,21 @@
             "locale": "zh-CN"
         },
         {
-            "name": "第一版主网 (111bz)",
+            "name": "111bz - 第一版主网",
             "author": "ivanzzz++",
             "path": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/chinese_novel/m.111bz.cc_ok/plugin.zip",
-            "version": 1,
+            "version": 2,
             "source": "http://m.111bz.cc",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/chinese_novel/m.111bz.cc_ok/icon.png",
-            "description": "第一版主网 - m.111bz.cc (truyen tien Trung, GBK)",
+            "description": "第一版主网 - m.111bz.cc (truyen tieng Trung, GBK)",
             "type": "novel",
             "locale": "zh-CN"
         },
         {
-            "name": "新暖才文学网 (翠微居)",
+            "name": "xncwxw - 新暖才文学网",
             "author": "ivanzzz++",
             "path": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/chinese_novel/xncwxw_ok/plugin.zip",
-            "version": 2,
+            "version": 3,
             "source": "https://m.xncwxw.net",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/chinese_novel/xncwxw_ok/icon.png",
             "description": "新暖才文学网 / 翠微居 - m.xncwxw.net (truyen tien Trung, GBK)",
@@ -74,7 +74,7 @@
             "name": "Truyen H",
             "author": "ivanzzz++",
             "path": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/novel/truyenh.top_ok/plugin.zip",
-            "version": 2,
+            "version": 3,
             "source": "https://truyenh.top/",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/novel/truyenh.top_ok/icon.png",
             "description": "Đọc truyện H trên truyenh.top (WordPress, lich-slg-style)",
