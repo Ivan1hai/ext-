@@ -30,7 +30,7 @@
             "name": "筆下中文網 (bixiazw)",
             "author": "ivanzzz++",
             "path": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/chinese_novel/bixiazw.net_ok/plugin.zip",
-            "version": 1,
+            "version": 2,
             "source": "https://www.bixiazw.net",
             "icon": "https://raw.githubusercontent.com/Ivan1hai/ext-/main/chinese_novel/bixiazw.net_ok/icon.png",
             "description": "筆下中文網 - Truyện tiếng Trung (PHP SSR, mục lục đầy đủ trong 1 trang).",
